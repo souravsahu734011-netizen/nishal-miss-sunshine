@@ -15,14 +15,14 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/bg/field.webp">
 <link rel="preload" as="image" href="assets/p2.webp">
 <style>
 :root{
   --ink:#0e0907; --ink2:#18100c; --cream:#f7ecdc; --cream2:#e9d9c3; --muted:#bfae98;
   --gold:#e9c58c; --gold2:#c8924c; --rose:#eaa5a0;
-  --serif:"Cormorant Garamond",Georgia,serif; --script:"Pinyon Script",cursive; --sans:"Manrope",system-ui,sans-serif;
+  --serif:"Cormorant Garamond",Georgia,serif; --script:"Dancing Script",cursive; --sans:"Manrope",system-ui,sans-serif;
   --ease:cubic-bezier(.2,.8,.2,1);
   --safe-b:env(safe-area-inset-bottom,0px); --safe-t:env(safe-area-inset-top,0px);
 }
@@ -71,17 +71,19 @@ button{font:inherit;color:inherit;cursor:pointer}
 #motes{position:absolute;inset:0;width:100%;height:100%}
 .flash{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(circle at 50% 48.5%,#fff8ea,#ffe2b0 40%,#f3c27f 100%);opacity:0;transition:opacity 1.4s ease .35s}
 #gate.enter .flash{opacity:1}
-.gate-inner{position:relative;z-index:2;text-align:center;padding:0 28px calc(46px + var(--safe-b));width:min(100%,520px);transition:opacity .7s ease,transform .9s var(--ease)}
+.gate-inner{position:relative;z-index:2;isolation:isolate;text-align:center;padding:0 28px calc(46px + var(--safe-b));width:min(100%,520px);transition:opacity .7s ease,transform .9s var(--ease)}
 #gate.enter .gate-inner{opacity:0;transform:translateY(24px)}
 .gate-inner > *{opacity:0;animation:rise 1.5s var(--ease) forwards;animation-play-state:paused}
 #gate.loaded .gate-inner > *{animation-play-state:running}
-.gate-inner > .eyebrow{animation-delay:.9s}.gate-for{animation-delay:1.3s}.gate-sub{animation-delay:3.4s}.gate-cta{animation-delay:3.9s}
-.gate-for{font:italic 400 22px var(--serif);color:var(--cream2);margin:20px 0 0;text-shadow:0 2px 20px rgba(0,0,0,.5)}
+.gate-inner::before{content:"";position:absolute;z-index:-1;left:-10%;right:-10%;top:-60px;bottom:-20px;background:radial-gradient(ellipse 60% 55% at 50% 45%,rgba(6,4,2,.62),rgba(6,4,2,0) 75%);pointer-events:none}
+.gate-line{font:500 clamp(25px,7vw,31px)/1.25 var(--script);color:#fff4e2;margin:0;text-shadow:0 1px 2px rgba(0,0,0,.6),0 3px 18px rgba(0,0,0,.7)}
+.gate-line{animation-delay:.9s}.gate-for{animation-delay:1.3s}.gate-sub{animation-delay:3.4s}.gate-cta{animation-delay:3.9s}
+.gate-for{font:italic 500 22px var(--serif);letter-spacing:.01em;color:#fff;margin:8px 0 0;text-shadow:0 1px 2px rgba(0,0,0,.6),0 3px 16px rgba(0,0,0,.7)}
 /* her name is written in, left to right, like ink */
 .gate-inner > .gate-name{opacity:1;animation:write 2.3s cubic-bezier(.55,.1,.35,1) 1.7s forwards;animation-play-state:paused;clip-path:inset(-20% 100% -20% 0)}
 #gate.loaded .gate-inner > .gate-name{animation-play-state:running}
 @keyframes write{to{clip-path:inset(-20% -12% -20% -12%)}}
-.gate-name{font:400 clamp(92px,28vw,150px)/1.05 var(--script);margin:0;padding:0 .12em;color:#f6d9a6;text-shadow:0 0 1px rgba(255,236,200,.4),0 12px 40px rgba(0,0,0,.55)}
+.gate-name{font:600 clamp(84px,25vw,140px)/1.1 var(--script);margin:0;padding:0 .12em;color:#f6d9a6;text-shadow:0 0 1px rgba(255,236,200,.4),0 12px 40px rgba(0,0,0,.55)}
 .gate-sub{font:italic 500 clamp(22px,6vw,28px) var(--serif);letter-spacing:.02em;color:var(--cream);margin:4px 0 30px;text-shadow:0 2px 20px rgba(0,0,0,.5)}
 .loader{position:absolute;z-index:4;left:50%;top:50%;width:64px;height:1px;margin-left:-32px;background:rgba(233,197,140,.18);overflow:hidden;transition:opacity .8s}
 .loader::after{content:"";position:absolute;inset:0;background:var(--gold);transform:translateX(-100%);animation:load 1.4s ease-in-out infinite}
@@ -177,10 +179,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .letter .shade{position:absolute;inset:0;background:linear-gradient(var(--ink),rgba(14,9,7,.35) 22%,rgba(14,9,7,.45) 78%,var(--ink))}
 .paper{position:relative;z-index:1;max-width:600px;margin:0 auto;padding:44px 26px 40px;border-radius:28px;background:linear-gradient(160deg,rgba(255,248,238,.14),rgba(255,248,238,.05));border:1px solid rgba(255,240,220,.22);-webkit-backdrop-filter:blur(22px) saturate(1.2);backdrop-filter:blur(22px) saturate(1.2);box-shadow:0 50px 100px -40px rgba(0,0,0,.8)}
 .paper .eyebrow{display:block;text-align:center}
-.paper h2{font:400 clamp(54px,16vw,84px)/1 var(--script);text-align:center;margin:22px 0 26px;color:#fff5e6}
+.paper h2{font:500 clamp(48px,14vw,76px)/1.1 var(--script);text-align:center;margin:22px 0 26px;color:#fff5e6}
 .paper p{font:400 19px/1.75 var(--serif);color:rgba(255,247,236,.92);margin:0 0 20px}
 .paper p:first-of-type::first-letter{font:500 54px/.8 var(--serif);float:left;padding:8px 10px 0 0;color:var(--gold)}
-.sign{font:400 clamp(26px,8vw,34px)/1.2 var(--script);white-space:nowrap;color:var(--gold);text-align:right;margin-top:26px}
+.sign{font:500 clamp(24px,7vw,30px)/1.3 var(--script);white-space:nowrap;color:var(--gold);text-align:right;margin-top:26px}
 
 /* ---------- 11:11 ---------- */
 .wish{position:relative;min-height:100svh;padding:110px 24px 100px;text-align:center;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
@@ -208,7 +210,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .finale .bg{position:absolute;inset:0;background:url(assets/bg/shore.webp) center/cover;will-change:transform}
 .finale .shade{position:absolute;inset:0;background:linear-gradient(var(--ink),rgba(14,9,7,.35) 30%,rgba(14,9,7,.55) 70%,var(--ink))}
 .finale-inner{position:relative;z-index:2;max-width:520px}
-.finale h2{font:400 clamp(50px,14.5vw,104px)/1 var(--script);margin:18px 0 22px;color:#fff6e8;text-shadow:0 10px 40px rgba(0,0,0,.35)}
+.finale h2{font:500 clamp(46px,13vw,96px)/1.08 var(--script);margin:18px 0 22px;color:#fff6e8;text-shadow:0 10px 40px rgba(0,0,0,.35)}
 .finale p{font:italic 400 22px/1.5 var(--serif);color:rgba(255,247,236,.92);margin:0 auto 34px;max-width:380px}
 .again{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:100px;border:1px solid rgba(255,240,220,.4);background:rgba(14,9,7,.3);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:600 11px var(--sans);letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:var(--cream)}
 footer{padding:28px 24px calc(110px + var(--safe-b));text-align:center;font:600 11px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
@@ -247,7 +249,7 @@ footer{padding:28px 24px calc(110px + var(--safe-b));text-align:center;font:600 
 .lb-slide{flex:0 0 100%;display:grid;place-items:center;padding:6px 16px}
 .lb-slide img{max-width:100%;max-height:100%;object-fit:contain;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
 .lb-cap{padding:16px 24px calc(26px + var(--safe-b));text-align:center;min-height:96px}
-.lb-cap h4{font:italic 500 26px/1.2 var(--serif);margin:0 0 4px}
+.lb-cap h3{font:italic 500 26px/1.2 var(--serif);margin:0 0 4px}
 .lb-cap p{margin:0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid rgba(247,236,220,.2);background:rgba(14,9,7,.45);font-size:18px;display:none}
 .lb-prev{left:14px}.lb-next{right:14px}
@@ -286,7 +288,7 @@ footer{padding:28px 24px calc(110px + var(--safe-b));text-align:center;font:600 
   </div>
   <div class="loader" aria-hidden="true"></div>
   <div class="gate-inner">
-    <div class="eyebrow">A little corner of the universe</div>
+    <p class="gate-line">a little corner of the universe,</p>
     <p class="gate-for">made, quietly, for</p>
     <h1 class="gate-name">Nishal</h1>
     <p class="gate-sub">Miss Sunshine ☀</p>
@@ -410,7 +412,7 @@ footer{padding:28px 24px calc(110px + var(--safe-b));text-align:center;font:600 
     <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
     <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button>
   </div>
-  <div class="lb-cap"><h4 id="lbTitle"></h4><p id="lbTag"></p></div>
+  <div class="lb-cap"><h3 id="lbTitle"></h3><p id="lbTag"></p></div>
 </div>
 
 <script>
