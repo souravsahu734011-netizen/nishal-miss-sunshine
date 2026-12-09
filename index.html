@@ -1,149 +1,103 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f8eee9"><meta name="description" content="A little corner of the universe, made for Nishal.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8eee9">
+<meta name="description" content="A little corner of the universe, made for Nishal.">
 <title>For Nishal, Miss Sunshine ☀</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Parisienne&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#fbf1ed;--paper2:#f5e4df;--ink:#442b35;--rose:#92566a;--muted:#927e80;--gold:#c7a16b;--white:#fffaf7}
-*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--paper)}body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;background:var(--paper);overflow-x:hidden}button{font:inherit}.grain{position:fixed;inset:0;pointer-events:none;z-index:30;opacity:.10;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");mix-blend-mode:multiply}
-#intro{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;padding:50px 22px;overflow:hidden;background:radial-gradient(ellipse at 50% 25%,#fffaf7 0,#f9e9e4 48%,#efd8d4 100%)}.intro-inner{position:relative;z-index:2;max-width:560px;animation:rise 1.4s both}.eyebrow{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#987d80}.flower-mark{font-size:24px;color:#bd8290;margin-bottom:22px;animation:bob 5s ease-in-out infinite}.pretitle{font:italic 20px "Playfair Display",serif;color:var(--rose);margin:0 0 -6px}.name{font:clamp(76px,18vw,142px)/.9 "Parisienne",cursive;color:#784456;letter-spacing:-.045em;margin:0;text-shadow:0 10px 35px #9e63701a}.sunshine{font:italic clamp(21px,5vw,29px) "Playfair Display",serif;color:#86636c;margin:20px 0 32px}.intro-copy{font-size:12px;letter-spacing:.05em;color:#927e80;line-height:1.8;max-width:310px;margin:0 auto 30px}.enter{border:1px solid #a77980;border-radius:100px;background:#fff9f6b8;color:#754655;padding:17px 27px;min-width:245px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;transition:.35s;box-shadow:0 10px 35px #7c45500c}.enter:hover{background:#784456;color:white;transform:translateY(-3px);box-shadow:0 15px 35px #78445624}.sound-note{font-size:10px;color:#a28d8c;margin-top:17px}.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.6;pointer-events:none}.orb.one{width:180px;height:180px;background:#f2c9c9;top:8%;left:-80px;animation:drift 13s ease-in-out infinite alternate}.orb.two{width:220px;height:220px;background:#f6d8b2;right:-110px;bottom:8%;animation:drift 16s ease-in-out infinite alternate-reverse}.petal{position:absolute;top:-10vh;color:#bd8492;opacity:.42;animation:fall linear infinite;pointer-events:none}.petal:nth-child(1){left:12%;animation-duration:17s}.petal:nth-child(2){left:28%;animation-duration:22s;animation-delay:-8s}.petal:nth-child(3){left:76%;animation-duration:19s;animation-delay:-4s}.petal:nth-child(4){left:91%;animation-duration:24s;animation-delay:-12s}
-@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}@keyframes bob{50%{transform:translateY(-8px) rotate(8deg)}}@keyframes drift{to{transform:translate(45px,-25px) scale(1.1)}}@keyframes fall{to{transform:translate3d(45px,115vh,0) rotate(420deg);opacity:0}}
-#experience{display:none;opacity:0;transition:opacity 1s}#experience.visible{display:block;opacity:1}.topbar{position:fixed;z-index:20;top:0;left:0;right:0;padding:13px 18px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(#fbf1edee,transparent);pointer-events:none}.brand{font:italic 17px "Playfair Display",serif}.music-btn{pointer-events:auto;border:1px solid #b88d94;background:#fff8f4d9;color:#744757;border-radius:40px;padding:9px 13px;font-size:10px;letter-spacing:.08em;cursor:pointer}.hero{min-height:94svh;display:grid;align-items:center;padding:90px 24px 55px;position:relative;overflow:hidden;background:linear-gradient(160deg,#f9e8e2,#f7eee8 55%,#ead7d4)}.hero:before{content:"";position:absolute;width:70vw;height:70vw;max-width:650px;max-height:650px;border-radius:50%;background:#e7b9bd55;filter:blur(45px);right:-28%;top:5%}.hero-grid{position:relative;z-index:1;max-width:1080px;width:100%;margin:auto;display:grid;grid-template-columns:1fr .86fr;align-items:center;gap:7vw}.hero-kicker,.section-kicker{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#a0787c}.hero h1{font:clamp(48px,8vw,94px)/.98 "Playfair Display",serif;font-weight:400;margin:22px 0;color:#704354}.hero h1 em{font-weight:400;color:#a96f7c}.hero-text{font-size:14px;line-height:1.9;color:#806c70;max-width:410px}.hero-photo{position:relative;max-width:390px;margin:auto;transform:rotate(2deg)}.hero-photo img{width:100%;height:min(68svh,620px);object-fit:cover;object-position:center 30%;border-radius:190px 190px 14px 14px;box-shadow:0 25px 70px #623d432b}.photo-stamp{position:absolute;bottom:18px;left:-22px;background:#fff9f4;padding:13px 18px;box-shadow:0 10px 30px #442b3518;font:italic 17px "Playfair Display",serif;transform:rotate(-5deg)}
-section.content{padding:105px 22px;position:relative}.section-head{text-align:center;max-width:620px;margin:0 auto 45px}.section-head h2{font:clamp(36px,7vw,62px)/1.1 "Playfair Display",serif;font-weight:400;margin:13px 0;color:#704354}.section-head p{font-size:13px;line-height:1.8;color:#907c7f}.gallery{max-width:1050px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px}.memory{margin:0;position:relative}.memory:nth-child(even){transform:translateY(42px)}.memory-frame{padding:9px 9px 17px;background:#fffaf7;box-shadow:0 14px 40px #67444b14;transform:rotate(var(--tilt));transition:transform .5s,box-shadow .5s}.memory-frame:hover{transform:rotate(0) translateY(-5px);box-shadow:0 22px 55px #67444b24}.memory img{cursor:zoom-in;display:block;width:100%;height:clamp(230px,47vw,490px);object-fit:cover;background:#eadbd6}.memory figcaption{padding:15px 7px 2px;text-align:center}.memory figcaption strong{display:block;font:italic 20px "Playfair Display",serif;font-weight:400;color:#774b5a}.memory figcaption span{display:block;margin-top:6px;font-size:10px;letter-spacing:.1em;color:#a28c8c}
-.letter-wrap{max-width:720px;margin:auto;background:#fff9f5;padding:clamp(28px,7vw,70px);box-shadow:0 25px 80px #764c5414;position:relative}.letter-wrap:before,.letter-wrap:after{content:"✿";position:absolute;color:#c58d96;font-size:23px}.letter-wrap:before{top:17px;left:20px}.letter-wrap:after{right:20px;bottom:17px}.letter-top{text-align:center;color:#b1858b;font-size:10px;letter-spacing:.25em;text-transform:uppercase}.letter-wrap h2{text-align:center;font:italic clamp(34px,6vw,52px) "Playfair Display",serif;font-weight:400;color:#794b5b;margin:22px 0}.letter-wrap p{font:16px/2 "Playfair Display",serif;color:#79676b}.signoff{font:italic 27px "Parisienne",cursive;color:#985f70;text-align:right;margin-top:24px}
-.pink-interlude{position:relative;overflow:hidden;text-align:center;padding:105px 20px;background:radial-gradient(circle at 18% 25%,#ff86b5 0,transparent 32%),radial-gradient(circle at 85% 80%,#b90065 0,transparent 38%),linear-gradient(130deg,#f04a91,#c51c72 55%,#842b69);color:#fff8f6}
-.pink-interlude:before,.pink-interlude:after{content:"♡";position:absolute;color:#ffe5ec55;font-size:clamp(100px,22vw,220px);animation:bob 7s ease-in-out infinite}
-.pink-interlude:before{left:4%;top:0}.pink-interlude:after{right:5%;bottom:-35px;animation-delay:-3s}
-.pink-interlude .eyebrow{color:#ffe2e9}.pink-interlude h2{position:relative;z-index:1;font:clamp(48px,11vw,100px)/1.05 "Parisienne",cursive;margin:18px 0;text-shadow:0 8px 35px #71134455}.pink-interlude p{position:relative;z-index:1;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#ffe4eb}
-.lightbox{position:fixed;inset:0;z-index:60;background:#1c111beF;display:none;align-items:center;justify-content:center;padding:22px}.lightbox.open{display:flex}.lightbox-inner{width:min(92vw,520px);max-height:90svh;text-align:center;color:#fff8f6}.lightbox img{max-height:72svh;max-width:100%;object-fit:contain;border:8px solid #fffaf5;box-shadow:0 25px 80px #0008}.lightbox p{font:italic 21px "Playfair Display",serif;margin:14px}.lightbox button{position:absolute;top:18px;right:20px;border:1px solid #ffffff88;background:#ffffff16;color:white;border-radius:50%;width:42px;height:42px;font-size:22px}
-.moon-section{background:linear-gradient(155deg,#292536,#473444 60%,#73505b);color:#fff4ef;text-align:center;overflow:hidden}.moon-section .section-kicker{color:#d6aeb4}.moon-section h2{color:#fff4ef}.moon-section p{color:#e2cdd0}.clock{font:clamp(70px,17vw,130px)/1 "Playfair Display",serif;color:#f4d7c6;letter-spacing:.04em;text-shadow:0 0 50px #f5c5c555;margin:35px 0}.wish-btn{border:1px solid #d7b5b8;color:#fff3ed;background:#ffffff10;border-radius:50px;padding:15px 24px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}.wish-message{min-height:60px;max-width:450px;margin:25px auto 0;font:italic 21px/1.5 "Playfair Display",serif;color:#f8dfe0}
+:root{--paper:#fbf1ed;--paper2:#f3e2dd;--ink:#492f39;--rose:#8d5669;--muted:#907c80;--white:#fffaf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--paper)}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}button{font:inherit}
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;min-height:100svh;padding:32px 22px;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 25%,#fffaf7 0,#f9e9e4 50%,#efd8d4 100%);transition:opacity .9s ease,visibility .9s ease}
+#intro.leaving{opacity:0;visibility:hidden;pointer-events:none}
+.intro-inner{position:relative;z-index:2;width:min(100%,560px);animation:rise 1.1s both}.flower{font-size:27px;color:#bd8290;margin-bottom:17px;animation:bob 5s ease-in-out infinite}.eyebrow{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#987d80}.pretitle{font:italic 20px "Playfair Display",serif;color:var(--rose);margin:27px 0 -6px}.name{font:clamp(76px,18vw,142px)/.95 "Parisienne",cursive;color:#784456;letter-spacing:-.04em;margin:0}.sunshine{font:italic clamp(22px,5vw,29px) "Playfair Display",serif;color:#86636c;margin:18px 0 25px}.intro-copy{font-size:12px;line-height:1.9;color:#927e80;max-width:320px;margin:0 auto 28px}.enter{border:1px solid #a77980;border-radius:100px;background:#fff9f6;color:#754655;padding:16px 26px;min-height:52px;min-width:245px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:.3s}.enter:hover{background:#784456;color:white;transform:translateY(-3px)}.sound-note{font-size:10px;color:#a28d8c;margin-top:15px}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.58;pointer-events:none}.orb.a{width:190px;height:190px;background:#f2c9c9;top:7%;left:-85px;animation:drift 13s ease-in-out infinite alternate}.orb.b{width:230px;height:230px;background:#f6d8b2;right:-115px;bottom:6%;animation:drift 16s ease-in-out infinite alternate-reverse}.petals{position:absolute;inset:0;pointer-events:none}.petal{position:absolute;top:-10%;color:#bd8492;opacity:.4;animation:fall 19s linear infinite}.petal:nth-child(1){left:12%}.petal:nth-child(2){left:30%;animation-delay:-7s;animation-duration:22s}.petal:nth-child(3){left:75%;animation-delay:-4s}.petal:nth-child(4){left:91%;animation-delay:-12s;animation-duration:24s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes bob{50%{transform:translateY(-8px) rotate(8deg)}}@keyframes drift{to{transform:translate(45px,-25px) scale(1.1)}}@keyframes fall{to{transform:translate3d(45px,115vh,0) rotate(420deg);opacity:0}}
+/* The experience stays rendered underneath the welcome cover, so a script or animation failure cannot leave an empty page. */
+#experience{min-height:100svh;display:block;opacity:1}.topbar{position:absolute;z-index:10;top:0;left:0;right:0;padding:15px clamp(15px,4vw,34px);display:flex;justify-content:space-between;align-items:center;background:linear-gradient(#fbf1edee,transparent)}.brand{font:italic 17px "Playfair Display",serif}.music-btn{border:1px solid #b88d94;background:#fff8f4;color:#744757;border-radius:40px;padding:10px 14px;min-height:40px;font-size:10px;letter-spacing:.06em;cursor:pointer}
+.hero{min-height:100svh;display:grid;align-items:center;padding:100px 24px 65px;position:relative;overflow:hidden;background:linear-gradient(155deg,#f9e8e2,#f7eee8 55%,#ead7d4)}.hero:before{content:"";position:absolute;width:65vw;height:65vw;max-width:650px;max-height:650px;border-radius:50%;background:#e7b9bd55;filter:blur(45px);right:-25%;top:4%}.hero-grid{position:relative;z-index:1;max-width:1080px;width:100%;margin:auto;display:grid;grid-template-columns:1fr .86fr;align-items:center;gap:7vw}.hero-kicker,.section-kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#a0787c}.hero h1{font:clamp(48px,8vw,94px)/.99 "Playfair Display",serif;font-weight:400;margin:22px 0;color:#704354}.hero h1 em{font-weight:400;color:#a96f7c}.hero-text{font-size:14px;line-height:1.9;color:#806c70;max-width:420px}.hero-photo{position:relative;width:min(100%,390px);margin:auto;transform:rotate(2deg)}.hero-sprite{width:100%;height:min(68svh,620px);border-radius:190px 190px 14px 14px;box-shadow:0 25px 70px #623d432b}.photo-stamp{position:absolute;bottom:18px;left:-22px;background:#fff9f4;padding:13px 18px;box-shadow:0 10px 30px #442b3518;font:italic 17px "Playfair Display",serif;transform:rotate(-5deg)}
+section.content{padding:100px 22px;position:relative}.section-head{text-align:center;max-width:620px;margin:0 auto 42px}.section-head h2{font:clamp(36px,7vw,62px)/1.1 "Playfair Display",serif;font-weight:400;margin:13px 0;color:#704354}.section-head p{font-size:13px;line-height:1.8;color:#907c7f}.gallery{max-width:1050px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px}.memory{margin:0;min-width:0}.memory:nth-child(even){transform:translateY(35px)}.memory-frame{padding:9px 9px 15px;background:#fffaf7;box-shadow:0 14px 40px #67444b14;transform:rotate(var(--tilt));transition:transform .4s,box-shadow .4s}.memory-frame:hover{transform:rotate(0) translateY(-5px);box-shadow:0 22px 55px #67444b24}.memory-photo{width:100%;height:clamp(230px,47vw,490px);cursor:zoom-in}.memory figcaption{padding:14px 7px 2px;text-align:center}.memory figcaption strong{display:block;font:italic 20px "Playfair Display",serif;font-weight:400;color:#774b5a}.memory figcaption span{display:block;margin-top:6px;font-size:10px;letter-spacing:.06em;color:#a28c8c}
+.sprite{background-image:url("assets/nishal-sprite.webp");background-repeat:no-repeat;background-size:200% 300%;background-color:#eadbd6}.p1,.p3,.p5{background-position-x:0%}.p2,.p4,.p6{background-position-x:100%}.p1,.p2{background-position-y:0%}.p3,.p4{background-position-y:50%}.p5,.p6{background-position-y:100%}
+.letter-section{background:#f3e3df}.letter-wrap{max-width:720px;margin:auto;background:#fff9f5;padding:clamp(28px,7vw,70px);box-shadow:0 25px 80px #764c5414;position:relative}.letter-top{text-align:center;color:#b1858b;font-size:10px;letter-spacing:.25em;text-transform:uppercase}.letter-wrap h2{text-align:center;font:italic clamp(34px,6vw,52px) "Playfair Display",serif;font-weight:400;color:#794b5b;margin:22px 0}.letter-wrap p{font:16px/2 "Playfair Display",serif;color:#79676b}.signoff{font:italic 27px "Parisienne",cursive;color:#985f70;text-align:right;margin-top:24px}
+.moon-section{background:linear-gradient(155deg,#292536,#473444 60%,#73505b);color:#fff4ef;text-align:center}.moon-section .section-kicker{color:#d6aeb4}.moon-section h2{color:#fff4ef}.moon-section p{color:#e2cdd0}.clock{font:clamp(70px,17vw,130px)/1 "Playfair Display",serif;color:#f4d7c6;letter-spacing:.04em;text-shadow:0 0 50px #f5c5c555;margin:35px 0}.wish-btn{border:1px solid #d7b5b8;color:#fff3ed;background:#ffffff10;border-radius:50px;padding:15px 24px;min-height:48px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}.wish-message{min-height:60px;max-width:450px;margin:25px auto 0;font:italic 21px/1.5 "Playfair Display",serif;color:#f8dfe0}
 .final{min-height:75svh;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 20%,#fffaf6,#f1deda);padding:90px 25px}.final h2{font:clamp(44px,10vw,84px)/1.05 "Parisienne",cursive;color:#794657;margin:18px 0}.final p{max-width:450px;font:italic 18px/1.8 "Playfair Display",serif;color:#876f74}.footer{padding:25px;text-align:center;color:#a58e90;font-size:9px;letter-spacing:.16em;background:#f1deda}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s}.reveal.in{opacity:1;transform:none}.music-panel{position:fixed;z-index:25;bottom:14px;left:50%;transform:translateX(-50%);width:min(350px,calc(100% - 28px));background:#fffaf4ed;border:1px solid #ead6d3;border-radius:16px;padding:9px 12px;display:none;align-items:center;gap:10px;box-shadow:0 10px 35px #422b351a;backdrop-filter:blur(12px)}.music-panel.show{display:flex}.music-panel span{font-size:10px;color:#77515d;flex:1}.music-panel a{font-size:10px;color:#8d5869;text-decoration:none;border:1px solid #d9b9bc;border-radius:30px;padding:8px 10px}
-
-/* Reliable sprite-backed original photo gallery */
-.sprite-photo{background-image:url('assets/nishal-sprite.webp');background-repeat:no-repeat;background-size:200% 300%;background-color:#eadbd6}
-.sprite-photo.p1,.sprite-photo.p3,.sprite-photo.p5{background-position-x:0%}
-.sprite-photo.p2,.sprite-photo.p4,.sprite-photo.p6{background-position-x:100%}
-.sprite-photo.p1,.sprite-photo.p2{background-position-y:0%}
-.sprite-photo.p3,.sprite-photo.p4{background-position-y:50%}
-.sprite-photo.p5,.sprite-photo.p6{background-position-y:100%}
-.hero .reveal{opacity:1;transform:none}
-.hero-photo .hero-sprite{width:100%;height:min(68svh,620px);border-radius:190px 190px 14px 14px;box-shadow:0 25px 70px #623d432b}
-.memory .sprite-photo{cursor:zoom-in;display:block;width:100%;height:clamp(230px,47vw,490px);transition:transform .5s}
-.memory .sprite-photo:hover{transform:scale(1.015)}
-.lightbox-sprite{width:min(92vw,520px);height:min(72svh,720px);background-image:url('assets/nishal-sprite.webp');background-repeat:no-repeat;background-size:200% 300%;border:8px solid #fffaf5;box-shadow:0 25px 80px #0008}
-@media(max-width:680px){.hero-photo .hero-sprite{height:52svh;max-height:480px}.memory .sprite-photo{height:clamp(210px,68vw,360px)}}
-
-@media(max-width:680px){.hero-grid{grid-template-columns:1fr;gap:35px;text-align:center}.hero{padding-top:95px}.hero-text{margin:auto}.hero-photo{width:min(78%,310px)}.hero-photo img{height:52svh;max-height:480px}.photo-stamp{left:-18px}.gallery{gap:22px 14px}.memory:nth-child(even){transform:translateY(24px)}.memory img{height:clamp(210px,68vw,360px)}section.content{padding:82px 17px}.letter-wrap p{font-size:15px}.topbar{padding:12px 14px}}
+.lightbox{position:fixed;inset:0;z-index:60;background:#1c111bef;display:none;align-items:center;justify-content:center;padding:18px}.lightbox.open{display:flex}.lightbox-inner{width:min(92vw,520px);max-height:90svh;text-align:center;color:#fff8f6}.lightbox-photo{width:min(92vw,520px);height:min(70svh,700px);border:8px solid #fffaf5;box-shadow:0 25px 80px #0008}.lightbox-inner p{font:italic 21px "Playfair Display",serif;margin:14px}.lightbox button{position:absolute;top:15px;right:16px;border:1px solid #ffffff88;background:#ffffff16;color:white;border-radius:50%;width:44px;height:44px;font-size:22px}
+.music-panel{position:fixed;z-index:25;bottom:14px;left:50%;transform:translateX(-50%);width:min(350px,calc(100% - 28px));background:#fffaf4ed;border:1px solid #ead6d3;border-radius:16px;padding:9px 12px;display:none;align-items:center;gap:10px;box-shadow:0 10px 35px #422b351a;backdrop-filter:blur(12px)}.music-panel.show{display:flex}.music-panel span{font-size:10px;color:#77515d;flex:1}.music-panel a{font-size:10px;color:#8d5869;text-decoration:none;border:1px solid #d9b9bc;border-radius:30px;padding:8px 10px}
+@media(max-width:700px){.topbar{padding:12px 14px}.hero{padding:90px 20px 55px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:34px;text-align:center}.hero-text{margin:0 auto}.hero-photo{width:min(78%,320px)}.hero-sprite{height:52svh;max-height:470px}.photo-stamp{left:-15px;font-size:15px}.gallery{grid-template-columns:1fr;gap:25px;max-width:460px}.memory:nth-child(even){transform:none}.memory-photo{height:clamp(300px,105vw,470px)}section.content{padding:78px 17px}.letter-wrap p{font-size:15px}.music-panel{bottom:10px}.clock{margin:28px 0}.final{min-height:65svh}}
+@media(max-width:360px){.name{font-size:70px}.enter{min-width:220px;padding:14px 18px}.brand{font-size:15px}.music-btn{padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
-<div class="grain"></div>
-<div id="intro">
- <div class="orb one"></div><div class="orb two"></div>
- <span class="petal">✿</span><span class="petal">✧</span><span class="petal">❀</span><span class="petal">✿</span>
- <div class="intro-inner">
-  <div class="flower-mark">✿</div><p class="eyebrow">A LITTLE CORNER OF THE UNIVERSE</p>
-  <p class="pretitle">a small world, made for</p><h1 class="name">Nishal</h1>
-  <p class="sunshine">Miss Sunshine ☀</p>
-  <p class="intro-copy">For the girl who brings her own kind of sunshine, even on cloudy days.</p>
-  <button class="enter" id="enter">ENTER YOUR LITTLE WORLD&nbsp; ↗</button>
-  <p class="sound-note">Best experienced with sound · take your time</p>
- </div>
+<div id="intro" aria-label="Welcome to Nishal's little world">
+ <div class="orb a"></div><div class="orb b"></div><div class="petals"><span class="petal">✿</span><span class="petal">✧</span><span class="petal">❀</span><span class="petal">✿</span></div>
+ <div class="intro-inner"><div class="flower">✿</div><p class="eyebrow">A LITTLE CORNER OF THE UNIVERSE</p><p class="pretitle">a small world, made for</p><h1 class="name">Nishal</h1><p class="sunshine">Miss Sunshine ☀</p><p class="intro-copy">For the girl who brings her own kind of sunshine, even on cloudy days.</p><button class="enter" id="enter">ENTER YOUR LITTLE WORLD&nbsp; ↗</button><p class="sound-note">Best experienced with sound · take your time</p></div>
 </div>
 <div id="experience">
- <header class="topbar"><div class="brand">for Nishal ✿</div><button class="music-btn" id="musicToggle">♫&nbsp; Play music</button></header>
- <main>
-  <section class="hero">
-   <div class="hero-grid">
-    <div class="reveal"><div class="hero-kicker">A NOTE FOR MISS SUNSHINE</div><h1>Some people<br>make the world<br><em>softer.</em></h1><p class="hero-text">And then there's you, Nishal. A little sunshine, a little storm, a whole lot of heart. This tiny corner of the internet is just a reminder that you're appreciated, exactly as you are.</p></div>
-    <div class="hero-photo reveal"><div class="sprite-photo p1 hero-sprite" role="img" aria-label="Nishal smiling in front of a green wall"></div><div class="photo-stamp">stay golden, sunshine ☀</div></div>
-   </div>
-  </section>
-  <section class="content">
-   <div class="section-head reveal"><div class="section-kicker">THE MANY SHADES OF SUNSHINE</div><h2>A little gallery of you.</h2><p>Six little snapshots. Six reminders that you make ordinary moments look lovely.</p></div>
-   <div class="gallery">
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1.4deg"><div class="sprite-photo p2" role="img" aria-label="Nishal enjoying a vivid sunset" tabindex="0"></div></div><figcaption><strong>Chasing the last light.</strong><span>Some sunsets know how to pose.</span></figcaption></figure>
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:1.2deg"><div class="sprite-photo p3" role="img" aria-label="Nishal standing among flowers in a green garden" tabindex="0"></div></div><figcaption><strong>In her own little garden.</strong><span>A little colour, a little calm.</span></figcaption></figure>
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:1.5deg"><div class="sprite-photo p4" role="img" aria-label="Nishal in a blue floral dress" tabindex="0"></div></div><figcaption><strong>Effortlessly lovely.</strong><span>Just being unapologetically you.</span></figcaption></figure>
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1deg"><div class="sprite-photo p5" role="img" aria-label="Nishal on a sunny waterfront" tabindex="0"></div></div><figcaption><strong>A little sunshine abroad.</strong><span>The world looks good from here.</span></figcaption></figure>
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1.3deg"><div class="sprite-photo p6" role="img" aria-label="Nishal smiling during an evening out" tabindex="0"></div></div><figcaption><strong>One for the memories.</strong><span>Keep this version of happy close.</span></figcaption></figure>
-   </div>
-  </section>
-  <section class="content" style="background:#f3e3df">
-   <div class="section-head reveal"><div class="section-kicker">A LETTER, JUST BECAUSE</div><h2>For the days you forget.</h2></div>
-   <article class="letter-wrap reveal">
-    <div class="letter-top">dear miss sunshine</div><h2>Hey, Nishal.</h2>
-    <p>I know you don't have to be sunshine every single day. You can be quiet, you can be annoyed, you can have your cloudy moments. You never have to pretend to be okay just to make the world comfortable.</p>
-    <p>I hope you know how genuinely good you are. I hope you keep finding reasons to smile, and when you can't find one, I hope a small reminder finds its way to you. And if I can be one of those reasons sometimes, that makes me happy.</p>
-    <p>So here's your reminder: you're appreciated, you're important, and you're still just as lovely on the grumpy days as you are on the brightest ones. No grand speech. Just something true.</p>
-    <div class="signoff">always cheering for you ☀</div>
-   </article>
-  </section>
-  <section class="content moon-section">
-   <div class="section-head reveal"><div class="section-kicker">THE LITTLE 11:11 CORNER</div><h2>Make a little wish.</h2><p>Whenever the clock finds its favourite numbers, here's a tiny reminder waiting for you.</p><div class="clock">11:11</div><button class="wish-btn" id="wish">TAP FOR YOUR REMINDER ✧</button><div class="wish-message" id="wishMessage" aria-live="polite"></div></div>
-  </section>
-  <section class="final">
-   <div class="reveal"><div class="flower-mark">✿</div><div class="section-kicker">ONE LAST THING</div><h2>Keep glowing,<br>Miss Sunshine.</h2><p>And on the days you don't feel like glowing, that's okay too. The sun gets to rest. ☀</p><div class="signoff" style="text-align:center">made with a little extra care</div></div>
-  </section>
- </main>
- <footer class="footer">A LITTLE CORNER OF THE UNIVERSE · MADE FOR NISHAL</footer>
+<header class="topbar"><div class="brand">for Nishal ✿</div><button class="music-btn" id="musicToggle">♫&nbsp; Music link</button></header>
+<main>
+<section class="hero"><div class="hero-grid"><div><div class="hero-kicker">A NOTE FOR MISS SUNSHINE</div><h1>Some people<br>make the world<br><em>softer.</em></h1><p class="hero-text">And then there's you, Nishal. A little sunshine, a little storm, a whole lot of heart. This tiny corner of the internet is just a reminder that you're appreciated, exactly as you are.</p></div><div class="hero-photo"><div class="sprite p1 hero-sprite" role="img" aria-label="Nishal smiling in front of a green wall"></div><div class="photo-stamp">stay golden, sunshine ☀</div></div></div></section>
+<section class="content"><div class="section-head"><div class="section-kicker">THE MANY SHADES OF SUNSHINE</div><h2>A little gallery of you.</h2><p>Six little snapshots. Six reminders that you make ordinary moments look lovely.</p></div>
+<div class="gallery">
+<figure class="memory"><div class="memory-frame" style="--tilt:-1.4deg"><div class="sprite p1 memory-photo" role="img" aria-label="Nishal smiling in front of a green wall" tabindex="0"></div></div><figcaption><strong>That familiar sunshine.</strong><span>A smile that makes a day softer.</span></figcaption></figure>
+<figure class="memory"><div class="memory-frame" style="--tilt:1.2deg"><div class="sprite p2 memory-photo" role="img" aria-label="Nishal enjoying a vivid sunset" tabindex="0"></div></div><figcaption><strong>Chasing the last light.</strong><span>Some sunsets know how to pose.</span></figcaption></figure>
+<figure class="memory"><div class="memory-frame" style="--tilt:1.5deg"><div class="sprite p3 memory-photo" role="img" aria-label="Nishal among flowers in a green garden" tabindex="0"></div></div><figcaption><strong>In her own little garden.</strong><span>A little colour, a little calm.</span></figcaption></figure>
+<figure class="memory"><div class="memory-frame" style="--tilt:-1deg"><div class="sprite p4 memory-photo" role="img" aria-label="Nishal in a blue floral dress" tabindex="0"></div></div><figcaption><strong>Effortlessly lovely.</strong><span>Just being unapologetically you.</span></figcaption></figure>
+<figure class="memory"><div class="memory-frame" style="--tilt:-1.3deg"><div class="sprite p5 memory-photo" role="img" aria-label="Nishal on a sunny waterfront" tabindex="0"></div></div><figcaption><strong>A little sunshine abroad.</strong><span>The world looks good from here.</span></figcaption></figure>
+<figure class="memory"><div class="memory-frame" style="--tilt:1deg"><div class="sprite p6 memory-photo" role="img" aria-label="Nishal smiling during an evening out" tabindex="0"></div></div><figcaption><strong>One for the memories.</strong><span>Keep this version of happy close.</span></figcaption></figure>
+</div></section>
+<section class="content letter-section"><div class="section-head"><div class="section-kicker">A LETTER, JUST BECAUSE</div><h2>For the days you forget.</h2></div><article class="letter-wrap"><div class="letter-top">dear miss sunshine</div><h2>Hey, Nishal.</h2><p>I know you don't have to be sunshine every single day. You can be quiet, you can be annoyed, you can have your cloudy moments. You never have to pretend to be okay just to make the world comfortable.</p><p>I hope you know how genuinely good you are. I hope you keep finding reasons to smile, and when you can't find one, I hope a small reminder finds its way to you. And if I can be one of those reasons sometimes, that makes me happy.</p><p>So here's your reminder: you're appreciated, you're important, and you're still just as lovely on the grumpy days as you are on the brightest ones. No grand speech. Just something true.</p><div class="signoff">always cheering for you ☀</div></article></section>
+<section class="content moon-section"><div class="section-head"><div class="section-kicker">THE LITTLE 11:11 CORNER</div><h2>Make a little wish.</h2><p>Whenever the clock finds its favourite numbers, here's a tiny reminder waiting for you.</p><div class="clock">11:11</div><button class="wish-btn" id="wish">TAP FOR YOUR REMINDER ✧</button><div class="wish-message" id="wishMessage" aria-live="polite"></div></div></section>
+<section class="final"><div><div class="flower">✿</div><div class="section-kicker">ONE LAST THING</div><h2>Keep glowing,<br>Miss Sunshine.</h2><p>And on the days you don't feel like glowing, that's okay too. The sun gets to rest. ☀</p><div class="signoff" style="text-align:center">made with a little extra care</div></div></section>
+</main><footer class="footer">A LITTLE CORNER OF THE UNIVERSE · MADE FOR NISHAL</footer>
 </div>
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview"><div class="lightbox-inner"><button id="lightboxClose" aria-label="Close photo">×</button><div id="lightboxImage" class="lightbox-sprite p1" role="img" aria-label="Nishal photograph"></div><p id="lightboxCaption"></p></div></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview"><div class="lightbox-inner"><button id="lightboxClose" aria-label="Close photo">×</button><div id="lightboxImage" class="sprite p1 lightbox-photo" role="img" aria-label="Nishal photograph"></div><p id="lightboxCaption"></p></div></div>
 <div class="music-panel" id="musicPanel"><span>♫ Cinnamon Girl · Lana Del Rey</span><a href="https://open.spotify.com/track/2mdEsXPu8ZmkHRRtAdC09e" target="_blank" rel="noopener">Open Spotify ↗</a></div>
 <script>
-const intro=document.getElementById('intro'), experience=document.getElementById('experience'), enter=document.getElementById('enter');
-let musicStarted=false;
-function startMusic(){
- if(musicStarted)return; musicStarted=true;
- // Spotify's own player is used; autoplay is requested after the visitor's tap.
- const frame=document.createElement('iframe');
- frame.title='Cinnamon Girl by Lana Del Rey on Spotify';
- frame.src='https://open.spotify.com/embed/track/2mdEsXPu8ZmkHRRtAdC09e?utm_source=generator&theme=0&autoplay=1';
- frame.width='300';frame.height='80';frame.style.cssText='position:fixed;right:12px;bottom:66px;width:300px;height:80px;max-width:calc(100vw - 24px);z-index:24;border:0;border-radius:12px;';frame.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';frame.loading='eager';
- document.body.appendChild(frame);
- document.getElementById('musicPanel').classList.add('show');
- document.getElementById('musicToggle').textContent='♫ Music link';
-}
-enter.addEventListener('click',()=>{
- intro.style.transition='opacity 1s, transform 1.2s';intro.style.opacity='0';intro.style.transform='scale(1.025)';
- setTimeout(()=>{intro.style.display='none';experience.style.display='block';requestAnimationFrame(()=>experience.classList.add('visible'));startMusic();window.scrollTo(0,0);revealObserver&&document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));},850);
-});
-document.getElementById('musicToggle').addEventListener('click',()=>window.open('https://open.spotify.com/track/2mdEsXPu8ZmkHRRtAdC09e','_blank','noopener'));
-const lightbox=document.getElementById('lightbox');
-const lightboxImage=document.getElementById('lightboxImage');
-document.querySelectorAll('.sprite-photo').forEach(photo=>{
- const open=()=>{
-  const cls=[...photo.classList].find(c=>/^p[1-6]$/.test(c))||'p1';
-  lightboxImage.className='lightbox-sprite '+cls;
-  lightboxImage.setAttribute('aria-label',photo.getAttribute('aria-label')||'Nishal photograph');
-  const figure=photo.closest('figure');
-  document.getElementById('lightboxCaption').textContent=figure?figure.querySelector('figcaption strong').textContent:'Nishal · Miss Sunshine';
-  lightbox.classList.add('open');
- };
- photo.addEventListener('click',open);
- photo.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
-});
-function closeLightbox(){lightbox.classList.remove('open')}
-document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
-lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
-const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');revealObserver.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
-const wishes=[
-"May your heart feel as light as the prettiest morning.",
-"May the things you quietly wish for find their way to you.",
-"Please never forget how much good you bring into the world.",
-"May today give you at least one reason for that lovely smile.",
-"Even on a cloudy day, you're still someone's sunshine."
-];
-document.getElementById('wish').addEventListener('click',()=>{
- const el=document.getElementById('wishMessage');el.style.opacity=0;
- setTimeout(()=>{el.textContent=wishes[Math.floor(Math.random()*wishes.length)];el.style.transition='opacity .7s';el.style.opacity=1},220);
-});
+(function(){
+ const intro=document.getElementById('intro');
+ const enter=document.getElementById('enter');
+ const panel=document.getElementById('musicPanel');
+ let musicFrame=null;
+ function startMusic(){
+   if(musicFrame)return;
+   musicFrame=document.createElement('iframe');
+   musicFrame.title='Cinnamon Girl by Lana Del Rey on Spotify';
+   musicFrame.src='https://open.spotify.com/embed/track/2mdEsXPu8ZmkHRRtAdC09e?utm_source=generator&theme=0';
+   musicFrame.width='300';musicFrame.height='80';
+   musicFrame.style.cssText='position:fixed;right:12px;bottom:70px;width:min(300px,calc(100vw - 24px));height:80px;z-index:24;border:0;border-radius:12px';
+   musicFrame.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+   document.body.appendChild(musicFrame);panel.classList.add('show');
+ }
+ enter.addEventListener('click',function(){
+   intro.classList.add('leaving');
+   document.body.style.overflow='auto';
+   startMusic();
+   window.setTimeout(function(){intro.remove()},950);
+ });
+ document.getElementById('musicToggle').addEventListener('click',function(){window.open('https://open.spotify.com/track/2mdEsXPu8ZmkHRRtAdC09e','_blank','noopener')});
+ const lightbox=document.getElementById('lightbox'), image=document.getElementById('lightboxImage');
+ document.querySelectorAll('.memory-photo').forEach(function(photo){
+   function open(){
+     const cls=Array.from(photo.classList).find(function(c){return /^p[1-6]$/.test(c)})||'p1';
+     image.className='sprite '+cls+' lightbox-photo';
+     image.setAttribute('aria-label',photo.getAttribute('aria-label')||'Nishal photograph');
+     document.getElementById('lightboxCaption').textContent=photo.closest('figure').querySelector('figcaption strong').textContent;
+     lightbox.classList.add('open');
+   }
+   photo.addEventListener('click',open);
+   photo.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+ });
+ function close(){lightbox.classList.remove('open')}
+ document.getElementById('lightboxClose').addEventListener('click',close);
+ lightbox.addEventListener('click',function(e){if(e.target===lightbox)close()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+ const wishes=["May your heart feel as light as the prettiest morning.","May the things you quietly wish for find their way to you.","Please never forget how much good you bring into the world.","May today give you at least one reason for that lovely smile.","Even on a cloudy day, you're still someone's sunshine."];
+ document.getElementById('wish').addEventListener('click',function(){document.getElementById('wishMessage').textContent=wishes[Math.floor(Math.random()*wishes.length)]});
+})();
 </script>
 </body></html>
