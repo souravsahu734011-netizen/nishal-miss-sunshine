@@ -22,6 +22,21 @@ section.content{padding:105px 22px;position:relative}.section-head{text-align:ce
 .moon-section{background:linear-gradient(155deg,#292536,#473444 60%,#73505b);color:#fff4ef;text-align:center;overflow:hidden}.moon-section .section-kicker{color:#d6aeb4}.moon-section h2{color:#fff4ef}.moon-section p{color:#e2cdd0}.clock{font:clamp(70px,17vw,130px)/1 "Playfair Display",serif;color:#f4d7c6;letter-spacing:.04em;text-shadow:0 0 50px #f5c5c555;margin:35px 0}.wish-btn{border:1px solid #d7b5b8;color:#fff3ed;background:#ffffff10;border-radius:50px;padding:15px 24px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}.wish-message{min-height:60px;max-width:450px;margin:25px auto 0;font:italic 21px/1.5 "Playfair Display",serif;color:#f8dfe0}
 .final{min-height:75svh;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 20%,#fffaf6,#f1deda);padding:90px 25px}.final h2{font:clamp(44px,10vw,84px)/1.05 "Parisienne",cursive;color:#794657;margin:18px 0}.final p{max-width:450px;font:italic 18px/1.8 "Playfair Display",serif;color:#876f74}.footer{padding:25px;text-align:center;color:#a58e90;font-size:9px;letter-spacing:.16em;background:#f1deda}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s}.reveal.in{opacity:1;transform:none}.music-panel{position:fixed;z-index:25;bottom:14px;left:50%;transform:translateX(-50%);width:min(350px,calc(100% - 28px));background:#fffaf4ed;border:1px solid #ead6d3;border-radius:16px;padding:9px 12px;display:none;align-items:center;gap:10px;box-shadow:0 10px 35px #422b351a;backdrop-filter:blur(12px)}.music-panel.show{display:flex}.music-panel span{font-size:10px;color:#77515d;flex:1}.music-panel a{font-size:10px;color:#8d5869;text-decoration:none;border:1px solid #d9b9bc;border-radius:30px;padding:8px 10px}
+
+/* Reliable sprite-backed original photo gallery */
+.sprite-photo{background-image:url('assets/nishal-sprite.webp');background-repeat:no-repeat;background-size:200% 300%;background-color:#eadbd6}
+.sprite-photo.p1,.sprite-photo.p3,.sprite-photo.p5{background-position-x:0%}
+.sprite-photo.p2,.sprite-photo.p4,.sprite-photo.p6{background-position-x:100%}
+.sprite-photo.p1,.sprite-photo.p2{background-position-y:0%}
+.sprite-photo.p3,.sprite-photo.p4{background-position-y:50%}
+.sprite-photo.p5,.sprite-photo.p6{background-position-y:100%}
+.hero .reveal{opacity:1;transform:none}
+.hero-photo .hero-sprite{width:100%;height:min(68svh,620px);border-radius:190px 190px 14px 14px;box-shadow:0 25px 70px #623d432b}
+.memory .sprite-photo{cursor:zoom-in;display:block;width:100%;height:clamp(230px,47vw,490px);transition:transform .5s}
+.memory .sprite-photo:hover{transform:scale(1.015)}
+.lightbox-sprite{width:min(92vw,520px);height:min(72svh,720px);background-image:url('assets/nishal-sprite.webp');background-repeat:no-repeat;background-size:200% 300%;border:8px solid #fffaf5;box-shadow:0 25px 80px #0008}
+@media(max-width:680px){.hero-photo .hero-sprite{height:52svh;max-height:480px}.memory .sprite-photo{height:clamp(210px,68vw,360px)}}
+
 @media(max-width:680px){.hero-grid{grid-template-columns:1fr;gap:35px;text-align:center}.hero{padding-top:95px}.hero-text{margin:auto}.hero-photo{width:min(78%,310px)}.hero-photo img{height:52svh;max-height:480px}.photo-stamp{left:-18px}.gallery{gap:22px 14px}.memory:nth-child(even){transform:translateY(24px)}.memory img{height:clamp(210px,68vw,360px)}section.content{padding:82px 17px}.letter-wrap p{font-size:15px}.topbar{padding:12px 14px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
@@ -46,17 +61,17 @@ section.content{padding:105px 22px;position:relative}.section-head{text-align:ce
   <section class="hero">
    <div class="hero-grid">
     <div class="reveal"><div class="hero-kicker">A NOTE FOR MISS SUNSHINE</div><h1>Some people<br>make the world<br><em>softer.</em></h1><p class="hero-text">And then there's you, Nishal. A little sunshine, a little storm, a whole lot of heart. This tiny corner of the internet is just a reminder that you're appreciated, exactly as you are.</p></div>
-    <div class="hero-photo reveal"><img src="assets/nishal-01.webp" alt="Nishal smiling in front of a green wall" fetchpriority="high"><div class="photo-stamp">stay golden, sunshine ☀</div></div>
+    <div class="hero-photo reveal"><div class="sprite-photo p1 hero-sprite" role="img" aria-label="Nishal smiling in front of a green wall"></div><div class="photo-stamp">stay golden, sunshine ☀</div></div>
    </div>
   </section>
   <section class="content">
    <div class="section-head reveal"><div class="section-kicker">THE MANY SHADES OF SUNSHINE</div><h2>A little gallery of you.</h2><p>Six little snapshots. Six reminders that you make ordinary moments look lovely.</p></div>
    <div class="gallery">
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1.4deg"><img src="assets/nishal-02.webp" alt="Nishal enjoying a vivid sunset" loading="lazy"></div><figcaption><strong>Chasing the last light.</strong><span>Some sunsets know how to pose.</span></figcaption></figure>
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:1.2deg"><img src="assets/nishal-03.webp" alt="Nishal standing among flowers in a green garden" loading="lazy"></div><figcaption><strong>In her own little garden.</strong><span>A little colour, a little calm.</span></figcaption></figure>
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:1.5deg"><img src="assets/nishal-04.webp" alt="Nishal in a blue floral dress" loading="lazy"></div><figcaption><strong>Effortlessly lovely.</strong><span>Just being unapologetically you.</span></figcaption></figure>
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1deg"><img src="assets/nishal-05.webp" alt="Nishal on a sunny waterfront" loading="lazy"></div><figcaption><strong>A little sunshine abroad.</strong><span>The world looks good from here.</span></figcaption></figure>
-    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1.3deg"><img src="assets/nishal-06.webp" alt="Nishal smiling during an evening out" loading="lazy"></div><figcaption><strong>One for the memories.</strong><span>Keep this version of happy close.</span></figcaption></figure>
+    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1.4deg"><div class="sprite-photo p2" role="img" aria-label="Nishal enjoying a vivid sunset" tabindex="0"></div></div><figcaption><strong>Chasing the last light.</strong><span>Some sunsets know how to pose.</span></figcaption></figure>
+    <figure class="memory reveal"><div class="memory-frame" style="--tilt:1.2deg"><div class="sprite-photo p3" role="img" aria-label="Nishal standing among flowers in a green garden" tabindex="0"></div></div><figcaption><strong>In her own little garden.</strong><span>A little colour, a little calm.</span></figcaption></figure>
+    <figure class="memory reveal"><div class="memory-frame" style="--tilt:1.5deg"><div class="sprite-photo p4" role="img" aria-label="Nishal in a blue floral dress" tabindex="0"></div></div><figcaption><strong>Effortlessly lovely.</strong><span>Just being unapologetically you.</span></figcaption></figure>
+    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1deg"><div class="sprite-photo p5" role="img" aria-label="Nishal on a sunny waterfront" tabindex="0"></div></div><figcaption><strong>A little sunshine abroad.</strong><span>The world looks good from here.</span></figcaption></figure>
+    <figure class="memory reveal"><div class="memory-frame" style="--tilt:-1.3deg"><div class="sprite-photo p6" role="img" aria-label="Nishal smiling during an evening out" tabindex="0"></div></div><figcaption><strong>One for the memories.</strong><span>Keep this version of happy close.</span></figcaption></figure>
    </div>
   </section>
   <section class="content" style="background:#f3e3df">
@@ -78,6 +93,7 @@ section.content{padding:105px 22px;position:relative}.section-head{text-align:ce
  </main>
  <footer class="footer">A LITTLE CORNER OF THE UNIVERSE · MADE FOR NISHAL</footer>
 </div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview"><div class="lightbox-inner"><button id="lightboxClose" aria-label="Close photo">×</button><div id="lightboxImage" class="lightbox-sprite p1" role="img" aria-label="Nishal photograph"></div><p id="lightboxCaption"></p></div></div>
 <div class="music-panel" id="musicPanel"><span>♫ Cinnamon Girl · Lana Del Rey</span><a href="https://open.spotify.com/track/2mdEsXPu8ZmkHRRtAdC09e" target="_blank" rel="noopener">Open Spotify ↗</a></div>
 <script>
 const intro=document.getElementById('intro'), experience=document.getElementById('experience'), enter=document.getElementById('enter');
@@ -99,11 +115,19 @@ enter.addEventListener('click',()=>{
 });
 document.getElementById('musicToggle').addEventListener('click',()=>window.open('https://open.spotify.com/track/2mdEsXPu8ZmkHRRtAdC09e','_blank','noopener'));
 const lightbox=document.getElementById('lightbox');
-document.querySelectorAll('.memory img').forEach(img=>img.addEventListener('click',()=>{
- const figure=img.closest('figure');const caption=figure.querySelector('figcaption strong').textContent;
- document.getElementById('lightboxImage').src=img.src;document.getElementById('lightboxImage').alt=img.alt;
- document.getElementById('lightboxCaption').textContent=caption;lightbox.classList.add('open');
-}));
+const lightboxImage=document.getElementById('lightboxImage');
+document.querySelectorAll('.sprite-photo').forEach(photo=>{
+ const open=()=>{
+  const cls=[...photo.classList].find(c=>/^p[1-6]$/.test(c))||'p1';
+  lightboxImage.className='lightbox-sprite '+cls;
+  lightboxImage.setAttribute('aria-label',photo.getAttribute('aria-label')||'Nishal photograph');
+  const figure=photo.closest('figure');
+  document.getElementById('lightboxCaption').textContent=figure?figure.querySelector('figcaption strong').textContent:'Nishal · Miss Sunshine';
+  lightbox.classList.add('open');
+ };
+ photo.addEventListener('click',open);
+ photo.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+});
 function closeLightbox(){lightbox.classList.remove('open')}
 document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
 lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});
